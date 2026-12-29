@@ -1,0 +1,29 @@
+name: Production checks
+on: [push, pull_request]
+jobs:
+  test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            game-assesment/package-lock.json
+            server/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Verify running production service
+        shell: bash
+        run: |
+          npm start > /tmp/office-grand-prix.log 2>&1 &
+          service_pid=$!
+          trap 'kill "$service_pid" || true' EXIT
+          for attempt in {1..60}; do
+            if curl --fail --silent http://127.0.0.1:3000/health; then break; fi
+            sleep 1
+          done
+          npm run test:production

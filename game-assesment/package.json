@@ -1,0 +1,45 @@
+{
+  "name": "game-assesment",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "map:inspect": "node scripts/inspect-map.mjs",
+    "test:browser:full": "node scripts/browser-smoke.mjs --full-race",
+    "assets:previews": "node scripts/generate-previews.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/rapier": "^2.2.0",
+    "howler": "^2.2.4",
+    "lucide-react": "^1.96.0",
+    "nanoid": "^6.0.2",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "socket.io-client": "^4.8.4",
+    "three": "^0.188.0",
+    "zustand": "^5.1.1",
+    "motion": "15.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/howler": "^2.2.13",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.188.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "leva": "^0.10.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

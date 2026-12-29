@@ -1,0 +1,14 @@
+**/node_modules
+**/.git
+**/.next
+**/.artifacts
+**/dist
+**/out
+**/coverage
+**/.env
+**/.env.*
+**/*.log
+**/*.tsbuildinfo
+.codex
+.agents
+.aws

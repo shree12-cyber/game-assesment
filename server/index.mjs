@@ -8,15 +8,31 @@ import { buildMapRuntime,nearestMapSample } from "./map-runtime.mjs";
 import { CARS,getCar } from "../game-assesment/lib/content/cars.ts";
 import { newProgress,progressRacer,rankRacers } from "../game-assesment/lib/race/logic.ts";
 
-export function createRaceServer({now=()=>Date.now(),reconnectGrace=20000}={}){
+export function isAllowedOrigin(origin,request){
+  if(!origin)return true;
+  const configured=(process.env.CLIENT_ORIGIN||process.env.CLIENT_ORIGINS||"").split(",").map(value=>value.trim()).filter(Boolean);
+  if(configured.includes(origin))return true;
+  try{
+    const url=new URL(origin);
+    if(!["http:","https:"].includes(url.protocol)||url.origin!==origin)return false;
+    const protocol=request?.headers["x-forwarded-proto"]?.split(",")[0].trim()||(request?.socket.encrypted?"https":"http");
+    if(request&&url.host===request.headers.host&&url.protocol===`${protocol}:`)return true;
+    if(process.env.NODE_ENV==="production")return false;
+    const host=url.hostname;
+    return host==="localhost"||host==="127.0.0.1"||/^192\.168\./.test(host)||/^10\./.test(host)||/^172\.(1[6-9]|2\d|3[01])\./.test(host);
+  }catch{return false;}
+}
+
+export function createRaceServer({now=()=>Date.now(),reconnectGrace=20000,requestHandler}={}){
   const rooms=new Map(),sessions=new Map();
-  const allowed=(origin)=>{if(!origin)return true;const configured=(process.env.CLIENT_ORIGIN||process.env.CLIENT_ORIGINS||"").split(",").map(value=>value.trim()).filter(Boolean);if(configured.includes(origin))return true;try{const host=new URL(origin).hostname;return host==="localhost"||host==="127.0.0.1"||/^192\.168\./.test(host)||/^10\./.test(host)||/^172\.(1[6-9]|2\d|3[01])\./.test(host);}catch{return false;}};
   const app=express();
   app.disable("x-powered-by");
+  app.set("trust proxy",1);
   app.get("/health",(_req,res)=>res.set("Cache-Control","no-store").json({ok:true,service:"apex-race-server",rooms:rooms.size,players:[...sessions.values()].filter(player=>player.connected).length}));
-  app.get("/",(_req,res)=>res.set("Cache-Control","no-store").json({service:"APEX race server",health:"/health"}));
+  if(requestHandler)app.use((req,res,next)=>Promise.resolve(requestHandler(req,res)).catch(next));
+  else app.get("/",(_req,res)=>res.set("Cache-Control","no-store").json({service:"APEX race server",health:"/health"}));
   const http=createServer(app);
-  const io=new Server(http,{cors:{origin:(origin,callback)=>callback(null,allowed(origin)),methods:["GET","POST"]},maxHttpBufferSize:32768,pingTimeout:10000});
+  const io=new Server(http,{cors:(req,callback)=>callback(null,{origin:isAllowedOrigin(req.headers.origin,req),methods:["GET","POST"]}),allowRequest:(req,callback)=>callback(null,isAllowedOrigin(req.headers.origin,req)),maxHttpBufferSize:32768,pingTimeout:10000});
   const publicRoom=r=>({code:r.code,hostId:r.hostId,players:[...r.players.values()].map(p=>({id:p.id,name:p.name,carId:p.carId,color:p.color,ready:p.ready,connected:p.connected})),trackId:r.trackId,laps:r.laps,phase:r.phase,tournament:r.tournament,stage:r.stage,participants:r.participants,startAt:r.startAt});
   const snapshot=r=>({room:publicRoom(r),racers:Object.fromEntries([...r.players.values()].filter(p=>r.participants.includes(p.id)).map(p=>[p.id,p.progress]).concat([...(r.retired??new Map()).entries()])),poses:[...r.players.values()].filter(p=>r.participants.includes(p.id)&&p.pose).map(p=>({...p.pose,id:p.id,time:now()})),serverTime:now()});
   const announce=r=>io.to(r.code).emit("room",publicRoom(r));
