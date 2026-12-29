@@ -1,0 +1,27 @@
+{
+  "name": "office-grand-prix",
+  "private": true,
+  "dependencies": {
+    "@react-three/postprocessing": "^3.2.3",
+    "motion": "^15.0.3",
+    "postprocessing": "^6.39.6"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix game-assesment install && npm --prefix server install",
+    "dev": "node scripts/run-game.mjs dev",
+    "dev:all": "node scripts/run-game.mjs dev",
+    "dev:frontend": "npm --prefix game-assesment run dev -- --hostname 0.0.0.0",
+    "dev:backend": "npm --prefix server run dev",
+    "start": "node scripts/run-game.mjs start",
+    "start:all": "node scripts/run-game.mjs start",
+    "start:frontend": "npm --prefix game-assesment run start -- --hostname 0.0.0.0",
+    "start:backend": "npm --prefix server start",
+    "build": "npm --prefix game-assesment run build",
+    "test": "node --test game-assesment/tests/*.test.mjs server/network.test.mjs",
+    "test:network": "node --test server/network.test.mjs",
+    "test:network:browser": "node scripts/multiplayer-browser-smoke.mjs"
+  }
+}
