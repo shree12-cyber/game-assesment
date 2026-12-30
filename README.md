@@ -1,4 +1,4 @@
-# Office Grand Prix
+# APEX Motorfest
 
 A browser racing game with eight GLB cars, three procedural circuits, Solo Race with AI opponents, and private multiplayer rooms for up to four colleagues. Play with keyboard or landscape touch controls.
 
@@ -18,7 +18,7 @@ The existing React frontend uses **Next.js 16**, rather than Vite. It has been p
 | Brake / hold to reverse | S / Down | Brake |
 | Steer | A / D or arrows | Left / right |
 | Handbrake / drift | Space | Drift |
-| Nitro | Shift | Nitro |
+| Nitro | Shift with accelerator | Hold BOOST (includes accelerator) |
 | Reset | R | HUD reset |
 | Camera | C | HUD camera |
 | Pause | Escape | HUD pause |
@@ -92,3 +92,35 @@ The repository does not include complete third-party model author/source/license
 - The custom server has a ten-second shutdown deadline. Active races are not persisted across deployments.
 
 Additional game implementation details are in [the frontend README](game-assesment/README.md).
+
+## Visual and mobile update
+
+The existing engine and multiplayer protocol are preserved. The three circuits
+now include improved road materials, terrain detail and cliff faces, reusable
+urban architecture, route-aligned signs and streetlights, foliage, atmospheric
+landscapes, and original in-engine track-card photographs. The showroom keeps
+all factory GLBs and adds a horizontal selector and responsive specifications.
+The race HUD uses separate portrait and landscape layouts with safe-area spacing.
+Touch boost holds its own throttle input and releases on cancellation, pause or
+focus loss; keyboard Shift retains its existing throttle requirement.
+
+Low/Medium/High presets control resolution, shadows, material detail, scenery
+visibility and effect budgets. High adds restrained bright-source bloom and
+FXAA. Resolution adapts to measured frame time. Presets share the original
+default city collision layout and deterministic scenic anchors.
+
+With the production server running, `npm run test:visual:browser` checks five
+viewports, garage/lobby layout, eight car loads, presets, real boost energy drain,
+multi-touch ownership, cancellation, focus loss, pause and drifting. It uses
+desktop Chrome touch emulation; real Android/iPhone compatibility and GPU
+performance still require physical-device testing.
+
+See the [reference study](game-assesment/docs/VISUAL_REFERENCE_STUDY.md),
+[verification report](game-assesment/docs/VISUAL_OVERHAUL_REPORT.md), and
+[third-party notices](THIRD_PARTY_NOTICES.md). No reference music, GPL code or
+proprietary Forza game assets are included.
+
+
+## Visual asset replacement
+
+The 3D city, local PBR surfaces, scanned scenery, GT concept presentation mesh, showroom, menu, garage and pause replacement are documented in [the visual replacement report](game-assesment/docs/VISUAL_REPLACEMENT_REPORT.md). New asset attribution is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Actual before/after captures and test reports are under `.artifacts/visual-replacement/`.

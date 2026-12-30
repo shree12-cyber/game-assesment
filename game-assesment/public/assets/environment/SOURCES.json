@@ -1,0 +1,139 @@
+[
+  {
+    "id": "modular_urban_apartments_facade",
+    "type": "model",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0-1.0",
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf"
+  },
+  {
+    "id": "modular_factory_facade",
+    "type": "model",
+    "source": "https://polyhaven.com/a/modular_factory_facade",
+    "license": "CC0-1.0",
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_factory_facade/modular_factory_facade_1k.gltf"
+  },
+  {
+    "id": "island_tree_01",
+    "type": "model",
+    "source": "https://polyhaven.com/a/island_tree_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/island_tree_01/island_tree_01_1k.gltf"
+  },
+  {
+    "id": "fir_sapling_medium",
+    "type": "model",
+    "source": "https://polyhaven.com/a/fir_sapling_medium",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fir_sapling_medium/fir_sapling_medium_1k.gltf"
+  },
+  {
+    "id": "rock_moss_set_01",
+    "type": "model",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf"
+  },
+  {
+    "id": "street_lamp_01",
+    "type": "model",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Josh Dean": "All"
+    },
+    "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_01/street_lamp_01_1k.gltf"
+  },
+  {
+    "id": "asphalt_02",
+    "type": "material",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "concrete_floor_02",
+    "type": "material",
+    "source": "https://polyhaven.com/a/concrete_floor_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "brick_wall_001",
+    "type": "material",
+    "source": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "Processing",
+      "Dimitrios Savva": "Photography"
+    }
+  },
+  {
+    "id": "modern_buildings",
+    "type": "HDRI",
+    "source": "https://polyhaven.com/a/modern_buildings",
+    "license": "CC0-1.0",
+    "authors": {
+      "Greg Zaal": "photography"
+    }
+  },
+  {
+    "id": "rocky_terrain_02",
+    "type": "material",
+    "source": "https://polyhaven.com/a/rocky_terrain_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  {
+    "id": "forest_ground_04",
+    "type": "material",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "Photography, Processing",
+      "Rico Cilliers": "Minor adjustment"
+    }
+  },
+  {
+    "id": "coast_sand_01",
+    "type": "material",
+    "source": "https://polyhaven.com/a/coast_sand_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "kloppenheim_06_puresky",
+    "type": "HDRI",
+    "source": "https://polyhaven.com/a/kloppenheim_06_puresky",
+    "license": "CC0-1.0",
+    "authors": {
+      "Greg Zaal": "Original",
+      "Jarod Guest": "Sky edits"
+    }
+  }
+]

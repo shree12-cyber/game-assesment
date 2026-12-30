@@ -2,9 +2,9 @@ import { ACTIVE_TRACK_IDS, buildTrack } from "./tracks.ts";
 import type { InstalledMap } from "../maps/types";
 
 const previewPath: Record<(typeof ACTIVE_TRACK_IDS)[number], string> = {
-  "horizon-city": "/previews/horizon-city.svg",
-  "coastal-escape": "/previews/coastal-escape.svg",
-  "mountain-rush": "/previews/mountain-rush.svg",
+  "horizon-city": "/previews/horizon-city-race.jpg",
+  "coastal-escape": "/previews/coastal-escape-race.jpg",
+  "mountain-rush": "/previews/mountain-rush-race.jpg",
 };
 
 /** The map cards and racing scene consume the same procedural TrackRuntime. */

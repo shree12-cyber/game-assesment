@@ -1,6 +1,6 @@
 "use client";
 import { useEffect } from "react";
-import { clearControls, controls, InputAction, useGame } from "./store";
+import { clearControls, setControlSource, InputAction, useGame } from "./store";
 
 const bindings: Record<string, InputAction> = {
   KeyW: "accelerate", ArrowUp: "accelerate", KeyS: "brake", ArrowDown: "brake",
@@ -9,17 +9,16 @@ const bindings: Record<string, InputAction> = {
 };
 export function useControls() {
   useEffect(() => {
-    const held = new Set<string>();
     function keyboard(e: KeyboardEvent) {
       if ((e.target as HTMLElement)?.closest("input, textarea, select")) return;
       const state = useGame.getState();
       if (state.screen !== "drive") return;
       const pressed = e.type === "keydown";
+      if (pressed && state.paused && e.code !== "Escape") return;
       if (bindings[e.code]) {
         e.preventDefault();
-        if (pressed) held.add(e.code); else held.delete(e.code);
         const action = bindings[e.code];
-        controls[action] = [...held].some((key) => bindings[key] === action);
+        setControlSource(action, `key:${e.code}`, pressed);
       }
       if (!pressed || e.repeat) return;
       if (e.code === "KeyR") state.reset();
@@ -27,16 +26,24 @@ export function useControls() {
       if (e.code === "Escape") { clearControls(); useGame.setState({ paused: !state.paused }); }
     }
     function blur() {
-      held.clear(); clearControls();
-      if (useGame.getState().screen === "drive") useGame.setState({ paused: true });
+      clearControls();
+      if (useGame.getState().screen === "drive") useGame.setState({ paused: true, boosting: false });
     }
     function visibility() { if (document.hidden) blur(); }
     window.addEventListener("keydown", keyboard); window.addEventListener("keyup", keyboard);
     window.addEventListener("blur", blur); document.addEventListener("visibilitychange", visibility);
+    const unsubscribe = useGame.subscribe((state, previous) => {
+      if (state.screen !== previous.screen || state.paused !== previous.paused) {
+        clearControls();
+        // Solo physics stops while paused, so it cannot publish boost-off for us.
+        if(state.boosting)useGame.setState({boosting:false});
+      }
+    });
     return () => {
       window.removeEventListener("keydown", keyboard); window.removeEventListener("keyup", keyboard);
       window.removeEventListener("blur", blur); document.removeEventListener("visibilitychange", visibility);
       clearControls();
+      unsubscribe();
     };
   }, []);
 }

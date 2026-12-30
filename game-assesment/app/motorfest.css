@@ -1,0 +1,127 @@
+/* Motorfest pavilion and game navigation. These layouts replace the landing-page deck. */
+.showroom-loading { position:absolute; left:60%; top:48%; z-index:3; display:flex; align-items:center; gap:12px; padding:14px 18px; background:#23362bce; color:#ece7d4; font-size:9px; letter-spacing:2px; pointer-events:none; }
+.showroom-loading i { width:16px; height:16px; border:1px solid #ece7d440; border-top-color:#ece7d4; border-radius:50%; animation:loading-spin 1s linear infinite; }
+@keyframes loading-spin { to { transform:rotate(360deg); } }
+.premium-ui .menu-shade { background: linear-gradient(90deg,#172724df, #17272490 31%,transparent 67%),linear-gradient(0deg,#14231ca0,transparent 32%); }
+.premium-ui .topbar { border:0; padding-inline:4.5%; }
+.premium-ui .local-badge { display:none; }
+.premium-ui .brand>span { font-size:28px; letter-spacing:1px; }
+.premium-ui .brand small { font-size:8px; letter-spacing:3.7px; }
+.motorfest-menu { justify-content:center; padding-bottom:5vh; }
+.festival-navigation { width:clamp(280px,30vw,450px); }
+.festival-navigation h1 { font-size:clamp(48px,5vw,88px); font-weight:850; font-style:italic; letter-spacing:-3px; line-height:.86; margin:25px 0 32px; }
+.festival-navigation h1 span { display:block; font-size:.23em; font-style:normal; letter-spacing:.55em; margin:18px 0 0 5px; }
+.festival-navigation nav { display:grid; gap:4px; }
+.festival-navigation nav button { display:flex; align-items:center; gap:15px; width:100%; min-height:56px; text-align:left; padding:14px 17px; color:#f9f4e7; border:0; border-left:2px solid #d4dacc36; background:#20342d55; font-size:clamp(13px,1.1vw,18px); letter-spacing:1px; font-weight:650; transition:background .2s,transform .2s; }
+.festival-navigation nav button>span { width:24px; font-size:10px; opacity:.5; font-weight:400; }
+.festival-navigation nav button>svg:last-child { margin-left:auto; }
+.festival-navigation nav button.festival-primary { background:#eae5cf; color:#20352e; border-left-color:#efaf5c; }
+.festival-navigation nav button:hover,.festival-navigation nav button:focus-visible { background:#faf1d9; color:#18352b; transform:translateX(5px); outline:2px solid #eec376; outline-offset:1px; }
+.festival-navigation>p { font-size:9px; letter-spacing:1.5px; margin-top:22px; opacity:.65; }
+.motorfest-menu .showcase-caption { bottom:12%; right:6%; text-shadow:0 2px 12px #102117; }
+.motorfest-menu .showcase-caption>strong { font-size:clamp(25px,2.5vw,42px); }
+.festival-location { position:absolute; right:6%; top:4%; font-size:9px; letter-spacing:2px; opacity:.8; text-align:right; }
+.festival-location span { display:block; margin-bottom:7px; font-size:11px; }
+.garage-view .menu-shade { background:linear-gradient(90deg,#14231cdd,#14231c66 30%,transparent 65%),linear-gradient(0deg,#172b22b0,transparent 30%); }
+.full-garage { width:320px; max-width:32%; margin:clamp(25px,7vh,90px) 4.5% 0; }
+.garage-main-copy h1 { font-size:clamp(32px,3.5vw,58px); letter-spacing:-1.5px; margin:18px 0 8px; }
+.garage-main-copy>p { font-size:12px; color:#ece8d8; }
+.garage-performance { display:grid; grid-template-columns:1fr; gap:17px; padding:24px 0 18px; border:0; }
+.performance-stat>span { display:flex; align-items:baseline; justify-content:space-between; gap:10px; font-size:9px; letter-spacing:1px; color:#e1e4d5; }
+.performance-stat b { display:flex; align-items:baseline; gap:6px; font-size:23px; line-height:1; letter-spacing:0; color:#fcf8e9; }
+.performance-stat b small { font-size:8px; font-weight:400; color:#d6dcc9; }
+.performance-stat>i { display:block; height:3px; background:#c5d0bf36; margin-top:9px; }
+.performance-stat>i>em { display:block; height:100%; background:#e9c78c; }
+.full-garage .garage-step-controls { margin-top:4px; }
+.full-garage .garage-step-controls button { width:44px; height:44px; border:1px solid #c6d2bd66; border-radius:0; background:#203c2c66; }
+.full-garage .car-picker { left:41%; right:4.5%; bottom:max(33px,env(safe-area-inset-bottom)); gap:7px; padding-bottom:7px; }
+.full-garage .car-picker button { flex-basis:138px; min-height:95px; padding:12px; background:#1e3028db; border-color:#b1c0a847; }
+.full-garage .car-picker button.selected { border-color:#f2c585; background:#516347dc; }
+.full-garage .car-preview { width:100%; height:54px; object-fit:cover; object-position:center; margin-bottom:5px; border-radius:1px; }
+.full-garage .garage-continue { margin-top:20px; background:#eae5cf; color:#20352e; font-size:10px; min-height:46px; }
+.full-garage .race-back-link { margin-top:17px; font-size:9px; }
+.full-garage .orbit-hint { bottom:153px; right:7%; font-size:8px; }
+.pause-overlay { position:absolute; inset:0; z-index:40; pointer-events:auto; background:linear-gradient(90deg,#13261df5,#13261dab 42%,#13261d22); backdrop-filter:blur(4px); display:flex; align-items:center; padding:max(30px,env(safe-area-inset-top)) max(5%,env(safe-area-inset-left)); overflow:auto; }
+.pause-navigation { width:min(430px,100%); }
+.pause-navigation h2 { font-size:clamp(48px,6vw,90px); font-style:italic; letter-spacing:-3px; line-height:1; margin:24px 0; }
+.pause-navigation h2 span { display:block; font-size:10px; font-style:normal; letter-spacing:3px; margin-top:15px; }
+.pause-navigation>p { font-size:12px; color:#c9d4c1; line-height:1.6; }
+.pause-navigation nav { display:grid; gap:6px; margin:28px 0; }
+.pause-navigation nav button { min-height:54px; display:flex; gap:15px; align-items:center; background:#354e3d77; border-left:2px solid #bbc5b366; padding:16px 20px; font-size:13px; letter-spacing:1px; text-align:left; }
+.pause-navigation nav button.pause-selected,.pause-navigation nav button:hover,.pause-navigation nav button:focus-visible { background:#eae5cf; color:#20352e; }
+.pause-navigation nav button svg:last-child:not(:first-child) { margin-left:auto; }
+.pause-navigation>small { font-size:9px; letter-spacing:2px; color:#b8c9b0; }
+.pause-side-note { margin-left:auto; align-self:flex-end; text-align:right; font-size:11px; line-height:1.6; letter-spacing:2px; }
+.pause-side-note strong { font-size:22px; }
+@media(max-width:767px) and (orientation:portrait) {
+  .showroom-loading { left:50%; top:32%; transform:translateX(-50%); white-space:nowrap; font-size:7px; }
+  .motorfest-menu { justify-content:flex-end; padding:0 6% max(30px,env(safe-area-inset-bottom)); }
+  .festival-navigation { width:100%; }
+  .festival-navigation h1 { font-size:48px; margin:10px 0 22px; }
+  .festival-navigation h1 span { margin-top:12px; }
+  .festival-navigation .race-kicker { font-size:8px; }
+  .festival-navigation nav { grid-template-columns:1fr 1fr; gap:6px; }
+  .festival-navigation nav button { min-height:55px; padding:10px; font-size:10px; gap:8px; letter-spacing:.3px; }
+  .festival-navigation nav button>span { display:none; }
+  .festival-navigation nav button svg { width:14px; }
+  .festival-navigation>p { font-size:7px; margin-top:15px; }
+  .festival-location { top:16px; font-size:7px; }
+  .festival-location span { font-size:9px; }
+  .premium-ui:has(.motorfest-menu) .menu-shade { background:linear-gradient(0deg,#172b20eb, #172b20b0 45%,transparent 72%); }
+  .full-garage { width:auto; max-width:none; margin:36px 6% 0; }
+  .full-garage .garage-main-copy h1 { font-size:32px; margin:10px 0 5px; }
+  .full-garage .garage-counter { font-size:9px; margin-top:8px; }
+  .full-garage .garage-performance { grid-template-columns:1fr 1fr; padding:12px 0; gap:13px 18px; }
+  .performance-stat>span { font-size:7px; letter-spacing:.4px; }
+  .performance-stat b { font-size:17px; }
+  .performance-stat b small { font-size:6px; }
+  .full-garage .garage-continue { position:absolute; bottom:max(128px,calc(env(safe-area-inset-bottom) + 113px)); left:6%; right:6%; min-height:44px; margin:0; font-size:9px; }
+  .full-garage .car-picker { left:6%; right:6%; bottom:max(24px,env(safe-area-inset-bottom)); }
+  .full-garage .car-picker button { flex-basis:118px; min-height:78px; }
+  .full-garage .car-preview { height:35px; }
+  .full-garage .race-back-link { margin-top:0; font-size:8px; }
+  .full-garage .garage-step-controls { top:51%; left:6%; right:6%; }
+  .full-garage .orbit-hint { bottom:185px; left:6%; right:6%; text-align:center; font-size:7px; }
+  .pause-side-note { display:none; }
+  .pause-navigation h2 { font-size:52px; }
+}
+@media(orientation:landscape) and (max-height:600px) {
+  .motorfest-menu { padding-top:10px; padding-bottom:15px; }
+  .festival-navigation { width:37%; }
+  .festival-navigation h1 { font-size:35px; margin:8px 0 15px; }
+  .festival-navigation h1 span { margin-top:10px; }
+  .festival-navigation .race-kicker { font-size:6px; }
+  .festival-navigation nav { gap:2px; }
+  .festival-navigation nav button { min-height:32px; padding:7px 10px; font-size:9px; gap:7px; }
+  .festival-navigation nav button>span { width:15px; font-size:7px; }
+  .festival-navigation nav button svg { width:12px; height:12px; }
+  .festival-navigation>p { display:none; }
+  .festival-location { top:12px; font-size:7px; }
+  .festival-location span { font-size:8px; }
+  .full-garage { max-width:32%; margin:12px 4%; }
+  .full-garage .race-kicker { font-size:6px; }
+  .full-garage .garage-main-copy h1 { font-size:26px; margin:7px 0; }
+  .full-garage .garage-main-copy>p { font-size:9px; }
+  .full-garage .garage-performance { gap:8px; padding:10px 0; }
+  .performance-stat>span { font-size:6px; }
+  .performance-stat b { font-size:16px; }
+  .performance-stat b small { font-size:6px; }
+  .performance-stat>i { height:2px; margin-top:4px; }
+  .full-garage .garage-step-controls { display:none; }
+  .full-garage .garage-continue { min-height:38px; font-size:8px; margin-top:8px; }
+  .full-garage .race-back-link { font-size:7px; margin-top:8px; }
+  .full-garage .car-picker { left:41%; right:4%; bottom:max(12px,env(safe-area-inset-bottom)); }
+  .full-garage .car-picker button { min-height:65px; flex-basis:112px; padding:8px; }
+  .full-garage .car-preview { height:29px; margin-bottom:3px; }
+  .full-garage .orbit-hint { bottom:98px; }
+  .pause-overlay { padding:16px 5%; }
+  .pause-navigation { width:48%; }
+  .pause-navigation h2 { font-size:40px; margin:12px 0; }
+  .pause-navigation h2 span { font-size:7px; margin-top:8px; }
+  .pause-navigation>p { font-size:9px; }
+  .pause-navigation nav { margin:15px 0; gap:4px; }
+  .pause-navigation nav button { min-height:40px; padding:10px 13px; font-size:10px; }
+  .pause-navigation>small { font-size:7px; }
+  .pause-side-note { font-size:8px; }
+  .pause-side-note strong { font-size:15px; }
+}

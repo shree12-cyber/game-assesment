@@ -118,11 +118,11 @@ function Actor({ driver, index, player }: { driver: Driver; index: number; playe
     if(visual.current&&tag.current){visual.current.getWorldPosition(projected.current);projected.current.y+=1.6;projected.current.project(camera);tag.current.style.visibility=projected.current.z>1||projected.current.z< -1||Math.abs(projected.current.x)>.78||projected.current.y<-.4||projected.current.y>.94?"hidden":"visible";}
     if(player){const s=scratch.current,state=useGame.getState();visual.current?.getWorldPosition(s.pos);visual.current?.getWorldQuaternion(s.rotation);
       s.forward.set(0,0,1).applyQuaternion(s.rotation);s.forward.y=0;s.forward.normalize();
-      s.desired.copy(s.pos).addScaledVector(s.forward,-(state.camera==="close"?6:9));s.desired.y=s.pos.y+3.6;
-      s.target.copy(s.pos).addScaledVector(s.forward,5);s.target.y+=.7;
+      s.desired.copy(s.pos).addScaledVector(s.forward,-(state.camera==="close"?5.28:7.92));s.desired.y=s.pos.y+3.168;
+      s.target.copy(s.pos).addScaledVector(s.forward,4.4);s.target.y+=.616;
       const smooth=1-Math.exp(-6*Math.min(dt,.05));if(!cameraInitialized.current){camera.position.copy(s.desired);s.look.copy(s.target);cameraInitialized.current=true;}
       camera.position.lerp(s.desired,smooth);s.look.lerp(s.target,smooth);camera.lookAt(s.look);
-      if(camera instanceof PerspectiveCamera){camera.fov+=(56+Math.min(state.speed*.025,7)+(state.boosting?4:0)-camera.fov)*smooth;camera.far=1000;camera.updateProjectionMatrix();}
+      if(camera instanceof PerspectiveCamera){const fov=56+Math.min(state.speed*.015,3);if(Math.abs(camera.fov-fov)>.01){camera.fov+=(fov-camera.fov)*smooth;camera.updateProjectionMatrix();}if(camera.far!==4500){camera.far=4500;camera.updateProjectionMatrix();}}
     }
 
   });

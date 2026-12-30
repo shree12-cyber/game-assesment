@@ -1,15 +1,10 @@
 import { create } from "zustand";
 import type { InstalledMap, RaceMapLayout } from "../maps/types";
 import { builtinMaps } from "../content/maps";
+import { clearControls } from "./input";
+export { controls, clearControls, setControlSource, type InputAction } from "./input";
 
 export type Screen = "menu" | "drive" | "garage" | "settings" | "help" | "maps" | "online" | "setup" | "results" | "import";
-export type InputAction = "accelerate" | "brake" | "left" | "right" | "drift" | "nitro";
-export const controls: Record<InputAction, boolean> = {
-  accelerate: false, brake: false, left: false, right: false, drift: false, nitro: false,
-};
-export function clearControls() {
-  for (const key of Object.keys(controls) as InputAction[]) controls[key] = false;
-}
 
 interface GameState {
   carId:string;

@@ -1,0 +1,1338 @@
+[
+  {
+    "id": "street",
+    "name": "APEX GT",
+    "slug": "apex-gt",
+    "source": ".artifacts/visual-replacement/car-concept/CarConcept.glb",
+    "rotationY": 0,
+    "license": "CC-BY-4.0",
+    "author": "Eric Chadwick / Darmstadt Graphics Group GmbH; original concept by Unity Fan",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "sourceDimensions": [
+      2.3379108607257555,
+      1.1488961303761165,
+      4.357385993003845
+    ],
+    "levels": [
+      {
+        "lod": 0,
+        "file": "/assets/cars/premium/apex-gt-lod0.glb",
+        "bytes": 5662256,
+        "triangles": 131684,
+        "dimensions": [
+          2.3379108905792236,
+          1.1488347375919978,
+          4.357386231422424
+        ],
+        "wheels": [
+          {
+            "name": "WheelFrontL",
+            "center": [
+              0.9754931926727296,
+              0.38375902175903287,
+              1.4856805801391602
+            ]
+          },
+          {
+            "name": "WheelFrontR",
+            "center": [
+              -0.9766749143600464,
+              0.3837589621543881,
+              1.4839684963226318
+            ]
+          },
+          {
+            "name": "WheelRearL",
+            "center": [
+              0.982513666152954,
+              0.3837589621543887,
+              -1.3140623569488523
+            ]
+          },
+          {
+            "name": "WheelRearR",
+            "center": [
+              -0.981704831123352,
+              0.3837589621543887,
+              -1.3140623569488523
+            ]
+          }
+        ],
+        "materialGroups": [
+          "Mechanical",
+          "Glass",
+          "",
+          "Interior 1",
+          "Floormat",
+          "Hardware",
+          "Interior 3 Carmine",
+          "Interior 2",
+          "Dashboard",
+          "Paint 2 Carmine",
+          "Paint 1 Carmine",
+          "Signallight",
+          "Brakelight",
+          "Headlight",
+          "Mirror",
+          "Brake",
+          "Disc",
+          "Tireside",
+          "Tiretread",
+          "Rim2",
+          "Rim1",
+          "Panel Sides"
+        ]
+      },
+      {
+        "lod": 1,
+        "file": "/assets/cars/premium/apex-gt-lod1.glb",
+        "bytes": 2878500,
+        "triangles": 54041,
+        "dimensions": [
+          2.337217330932617,
+          1.148695620351092,
+          4.357102990150452
+        ],
+        "wheels": [
+          {
+            "name": "WheelFrontL",
+            "center": [
+              0.9754931926727296,
+              0.38375902175903287,
+              1.4856805801391602
+            ]
+          },
+          {
+            "name": "WheelFrontR",
+            "center": [
+              -0.9766749143600464,
+              0.3837589621543881,
+              1.4839684963226318
+            ]
+          },
+          {
+            "name": "WheelRearL",
+            "center": [
+              0.982513666152954,
+              0.3837589621543887,
+              -1.3140623569488523
+            ]
+          },
+          {
+            "name": "WheelRearR",
+            "center": [
+              -0.981704831123352,
+              0.3837589621543887,
+              -1.3140623569488523
+            ]
+          }
+        ],
+        "materialGroups": [
+          "Mechanical",
+          "Glass",
+          "",
+          "Interior 1",
+          "Floormat",
+          "Hardware",
+          "Interior 3 Carmine",
+          "Interior 2",
+          "Dashboard",
+          "Paint 2 Carmine",
+          "Paint 1 Carmine",
+          "Signallight",
+          "Brakelight",
+          "Headlight",
+          "Mirror",
+          "Brake",
+          "Disc",
+          "Tireside",
+          "Tiretread",
+          "Rim2",
+          "Rim1",
+          "Panel Sides"
+        ]
+      },
+      {
+        "lod": 2,
+        "file": "/assets/cars/premium/apex-gt-lod2.glb",
+        "bytes": 1919612,
+        "triangles": 30844,
+        "dimensions": [
+          2.335652709007263,
+          1.1486574733784358,
+          4.353357911109924
+        ],
+        "wheels": [
+          {
+            "name": "WheelFrontL",
+            "center": [
+              0.9754931926727296,
+              0.38375902175903287,
+              1.4856805801391602
+            ]
+          },
+          {
+            "name": "WheelFrontR",
+            "center": [
+              -0.9766749143600464,
+              0.3837589621543881,
+              1.4839684963226318
+            ]
+          },
+          {
+            "name": "WheelRearL",
+            "center": [
+              0.982513666152954,
+              0.3837589621543887,
+              -1.3140623569488523
+            ]
+          },
+          {
+            "name": "WheelRearR",
+            "center": [
+              -0.981704831123352,
+              0.3837589621543887,
+              -1.3140623569488523
+            ]
+          }
+        ],
+        "materialGroups": [
+          "Mechanical",
+          "Glass",
+          "",
+          "Interior 1",
+          "Floormat",
+          "Hardware",
+          "Interior 3 Carmine",
+          "Interior 2",
+          "Dashboard",
+          "Paint 2 Carmine",
+          "Paint 1 Carmine",
+          "Signallight",
+          "Brakelight",
+          "Headlight",
+          "Mirror",
+          "Brake",
+          "Disc",
+          "Tireside",
+          "Tiretread",
+          "Rim2",
+          "Rim1",
+          "Panel Sides"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drift",
+    "name": "APEX RS",
+    "slug": "apex-rs",
+    "source": ".artifacts/five-vehicle-upgrade/rs-source.glb",
+    "rotationY": 3.141592653589793,
+    "license": "MIT",
+    "author": "OSDS contributors (2026)",
+    "url": "https://github.com/OSDSOnline/osds/blob/1b6266e5029d620208a971eab578a885ffca9881/data/art/cars/porsche992/porsche992.glb",
+    "sourceDimensions": [
+      1.8807882070541382,
+      1.349745324897766,
+      4.519601821899414
+    ],
+    "levels": [
+      {
+        "lod": 0,
+        "file": "/assets/cars/premium/apex-rs-lod0.glb",
+        "bytes": 3610384,
+        "triangles": 135386,
+        "dimensions": [
+          1.8807882070541382,
+          1.349745324897766,
+          4.519601821899414
+        ],
+        "wheels": [
+          {
+            "name": "wheel_fr",
+            "center": [
+              0.7945,
+              0.3296,
+              -1.225
+            ]
+          },
+          {
+            "name": "wheel_fl",
+            "center": [
+              -0.7945,
+              0.3296,
+              -1.225
+            ]
+          },
+          {
+            "name": "wheel_rr",
+            "center": [
+              0.7785,
+              0.3437,
+              1.225
+            ]
+          },
+          {
+            "name": "wheel_rl",
+            "center": [
+              -0.7785,
+              0.3437,
+              1.225
+            ]
+          }
+        ],
+        "materialGroups": [
+          "arch_liner_plastic",
+          "barrel_dark",
+          "black_plastic",
+          "brake_caliper",
+          "brake_disc",
+          "cab_aluminium",
+          "cab_belt_cloth",
+          "cab_carpet",
+          "cab_chrome",
+          "cab_cloth_lining",
+          "cab_cloth_seat",
+          "cab_dial_rpm",
+          "cab_dial_speed",
+          "cab_gloss_black",
+          "cab_interior_accent",
+          "cab_interior_hard",
+          "cab_interior_soft",
+          "cab_lamp_clear",
+          "cab_leather_dash",
+          "cab_leather_seat",
+          "cab_leather_trim",
+          "cab_mark_white",
+          "cab_red_button",
+          "cab_rubber",
+          "cab_screen_main",
+          "cab_screen_trip",
+          "cab_seam_dark",
+          "cab_speaker",
+          "cab_thread_accent",
+          "car_paint",
+          "dark_void",
+          "headlight_drl",
+          "headlight_low",
+          "indicator_amber",
+          "lamp_cover_glass",
+          "mesh_black",
+          "mirror",
+          "number_plate_blank",
+          "plate_light",
+          "taillight_red",
+          "taillight_red_cover",
+          "tyre_rubber",
+          "tyre_side_wall",
+          "underbody_dark",
+          "wheel_alloy",
+          "window_glass"
+        ]
+      },
+      {
+        "lod": 1,
+        "file": "/assets/cars/premium/apex-rs-lod1.glb",
+        "bytes": 1717800,
+        "triangles": 52138,
+        "dimensions": [
+          1.8807882070541382,
+          1.3482151246547698,
+          4.518712520599365
+        ],
+        "wheels": [
+          {
+            "name": "wheel_fr",
+            "center": [
+              0.7945,
+              0.3296,
+              -1.225
+            ]
+          },
+          {
+            "name": "wheel_fl",
+            "center": [
+              -0.7945,
+              0.3296,
+              -1.225
+            ]
+          },
+          {
+            "name": "wheel_rr",
+            "center": [
+              0.7785,
+              0.3437,
+              1.225
+            ]
+          },
+          {
+            "name": "wheel_rl",
+            "center": [
+              -0.7785,
+              0.3437,
+              1.225
+            ]
+          }
+        ],
+        "materialGroups": [
+          "arch_liner_plastic",
+          "barrel_dark",
+          "black_plastic",
+          "brake_caliper",
+          "brake_disc",
+          "cab_aluminium",
+          "cab_belt_cloth",
+          "cab_carpet",
+          "cab_chrome",
+          "cab_cloth_lining",
+          "cab_cloth_seat",
+          "cab_dial_rpm",
+          "cab_dial_speed",
+          "cab_gloss_black",
+          "cab_interior_accent",
+          "cab_interior_hard",
+          "cab_interior_soft",
+          "cab_lamp_clear",
+          "cab_leather_dash",
+          "cab_leather_seat",
+          "cab_leather_trim",
+          "cab_mark_white",
+          "cab_red_button",
+          "cab_rubber",
+          "cab_screen_main",
+          "cab_screen_trip",
+          "cab_seam_dark",
+          "cab_speaker",
+          "cab_thread_accent",
+          "car_paint",
+          "dark_void",
+          "headlight_drl",
+          "headlight_low",
+          "indicator_amber",
+          "lamp_cover_glass",
+          "mesh_black",
+          "mirror",
+          "number_plate_blank",
+          "plate_light",
+          "taillight_red",
+          "taillight_red_cover",
+          "tyre_rubber",
+          "tyre_side_wall",
+          "underbody_dark",
+          "wheel_alloy",
+          "window_glass"
+        ]
+      },
+      {
+        "lod": 2,
+        "file": "/assets/cars/premium/apex-rs-lod2.glb",
+        "bytes": 912292,
+        "triangles": 20524,
+        "dimensions": [
+          1.8807882070541382,
+          1.338557443666458,
+          4.518712520599365
+        ],
+        "wheels": [
+          {
+            "name": "wheel_fr",
+            "center": [
+              0.7945,
+              0.3296,
+              -1.225
+            ]
+          },
+          {
+            "name": "wheel_fl",
+            "center": [
+              -0.7945,
+              0.3296,
+              -1.225
+            ]
+          },
+          {
+            "name": "wheel_rr",
+            "center": [
+              0.7785,
+              0.3437,
+              1.225
+            ]
+          },
+          {
+            "name": "wheel_rl",
+            "center": [
+              -0.7785,
+              0.3437,
+              1.225
+            ]
+          }
+        ],
+        "materialGroups": [
+          "arch_liner_plastic",
+          "barrel_dark",
+          "black_plastic",
+          "brake_caliper",
+          "brake_disc",
+          "cab_aluminium",
+          "cab_belt_cloth",
+          "cab_carpet",
+          "cab_chrome",
+          "cab_cloth_lining",
+          "cab_cloth_seat",
+          "cab_dial_rpm",
+          "cab_dial_speed",
+          "cab_gloss_black",
+          "cab_interior_accent",
+          "cab_interior_hard",
+          "cab_interior_soft",
+          "cab_lamp_clear",
+          "cab_leather_dash",
+          "cab_leather_seat",
+          "cab_leather_trim",
+          "cab_mark_white",
+          "cab_red_button",
+          "cab_rubber",
+          "cab_screen_main",
+          "cab_screen_trip",
+          "cab_seam_dark",
+          "cab_speaker",
+          "cab_thread_accent",
+          "car_paint",
+          "dark_void",
+          "headlight_drl",
+          "headlight_low",
+          "indicator_amber",
+          "lamp_cover_glass",
+          "mesh_black",
+          "mirror",
+          "number_plate_blank",
+          "plate_light",
+          "taillight_red",
+          "taillight_red_cover",
+          "tyre_rubber",
+          "tyre_side_wall",
+          "underbody_dark",
+          "wheel_alloy",
+          "window_glass"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hyper",
+    "name": "APEX HYPER",
+    "slug": "apex-hyper",
+    "tevy": "supercar",
+    "rotationY": 0,
+    "license": "CC0-1.0",
+    "author": "tevy",
+    "url": "https://tevy.dev/models/supercar",
+    "sourceDimensions": [
+      2.3213619378719166,
+      1.1592913600806014,
+      4.600839614868164
+    ],
+    "levels": [
+      {
+        "lod": 0,
+        "file": "/assets/cars/premium/apex-hyper-lod0.glb",
+        "bytes": 8102908,
+        "triangles": 159952,
+        "dimensions": [
+          2.321362037591257,
+          1.1592913600806014,
+          4.600839614868164
+        ],
+        "wheels": [
+          {
+            "name": "wheel_FL",
+            "center": [
+              0.8600000143051147,
+              0.3310000002384186,
+              1.309999942779541
+            ]
+          },
+          {
+            "name": "wheel_FR",
+            "center": [
+              -0.8600000143051147,
+              0.3310000002384186,
+              1.309999942779541
+            ]
+          },
+          {
+            "name": "wheel_RL",
+            "center": [
+              0.8500000238418579,
+              0.35499998927116394,
+              -1.3899999856948853
+            ]
+          },
+          {
+            "name": "wheel_RR",
+            "center": [
+              -0.8500000238418579,
+              0.35499998927116394,
+              -1.3899999856948853
+            ]
+          }
+        ],
+        "materialGroups": [
+          "paint",
+          "mesh",
+          "carbon",
+          "trim_matte",
+          "trim_gloss",
+          "lamp_housing",
+          "exhaust",
+          "underbody",
+          "panel_gap",
+          "interior",
+          "leather",
+          "leather_quilted",
+          "suede",
+          "screen",
+          "brushed_metal",
+          "light_amber",
+          "glass_frit",
+          "glass_clear",
+          "caliper",
+          "light_drl",
+          "chrome",
+          "glass",
+          "light_front",
+          "lens_clear",
+          "light_rear",
+          "reflector_red",
+          "bolt",
+          "mirror_glass",
+          "lens_red",
+          "tire",
+          "rim_paint",
+          "brake_disc",
+          "disc_edge",
+          "hub"
+        ]
+      },
+      {
+        "lod": 1,
+        "file": "/assets/cars/premium/apex-hyper-lod1.glb",
+        "bytes": 2323272,
+        "triangles": 44632,
+        "dimensions": [
+          2.319389205149463,
+          1.1592577179847439,
+          4.601000070571899
+        ],
+        "wheels": [
+          {
+            "name": "wheel_FL",
+            "center": [
+              0.8600000143051147,
+              0.3310000002384186,
+              1.309999942779541
+            ]
+          },
+          {
+            "name": "wheel_FR",
+            "center": [
+              -0.8600000143051147,
+              0.3310000002384186,
+              1.309999942779541
+            ]
+          },
+          {
+            "name": "wheel_RL",
+            "center": [
+              0.8500000238418579,
+              0.35499998927116394,
+              -1.3899999856948853
+            ]
+          },
+          {
+            "name": "wheel_RR",
+            "center": [
+              -0.8500000238418579,
+              0.35499998927116394,
+              -1.3899999856948853
+            ]
+          }
+        ],
+        "materialGroups": [
+          "paint",
+          "mesh",
+          "carbon",
+          "trim_matte",
+          "trim_gloss",
+          "lamp_housing",
+          "exhaust",
+          "underbody",
+          "panel_gap",
+          "interior",
+          "leather",
+          "leather_quilted",
+          "suede",
+          "screen",
+          "brushed_metal",
+          "light_amber",
+          "glass_frit",
+          "glass_clear",
+          "caliper",
+          "light_drl",
+          "chrome",
+          "glass",
+          "light_front",
+          "lens_clear",
+          "light_rear",
+          "reflector_red",
+          "mirror_glass",
+          "lens_red",
+          "tire",
+          "rim_paint",
+          "brake_disc",
+          "disc_edge",
+          "hub",
+          "bolt"
+        ]
+      },
+      {
+        "lod": 2,
+        "file": "/assets/cars/premium/apex-hyper-lod2.glb",
+        "bytes": 362532,
+        "triangles": 5432,
+        "dimensions": [
+          2.3161028450295404,
+          1.1578795080754816,
+          4.599378824234009
+        ],
+        "wheels": [
+          {
+            "name": "wheel_FL",
+            "center": [
+              0.8600000143051147,
+              0.3310000002384186,
+              1.309999942779541
+            ]
+          },
+          {
+            "name": "wheel_FR",
+            "center": [
+              -0.8600000143051147,
+              0.3310000002384186,
+              1.309999942779541
+            ]
+          },
+          {
+            "name": "wheel_RL",
+            "center": [
+              0.8500000238418579,
+              0.35499998927116394,
+              -1.3899999856948853
+            ]
+          },
+          {
+            "name": "wheel_RR",
+            "center": [
+              -0.8500000238418579,
+              0.35499998927116394,
+              -1.3899999856948853
+            ]
+          }
+        ],
+        "materialGroups": [
+          "paint",
+          "mesh",
+          "carbon",
+          "trim_matte",
+          "trim_gloss",
+          "lamp_housing",
+          "exhaust",
+          "underbody",
+          "panel_gap",
+          "interior",
+          "leather",
+          "leather_quilted",
+          "suede",
+          "screen",
+          "glass_clear",
+          "light_drl",
+          "chrome",
+          "light_rear",
+          "brushed_metal",
+          "glass",
+          "mirror_glass",
+          "lens_clear",
+          "lens_red",
+          "tire",
+          "rim_paint",
+          "hub"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "muscle",
+    "name": "APEX MUSCLE",
+    "slug": "apex-muscle",
+    "source": ".artifacts/five-vehicle-upgrade/muscle-candidate.glb",
+    "rotationY": 3.141592653589793,
+    "license": "MIT",
+    "author": "OSDS contributors (2026)",
+    "url": "https://github.com/OSDSOnline/osds/blob/1b6266e5029d620208a971eab578a885ffca9881/data/art/cars/nextgenstock/nextgenstock.glb",
+    "sourceDimensions": [
+      2.002446174621582,
+      1.5090597730636597,
+      4.936265707015991
+    ],
+    "levels": [
+      {
+        "lod": 0,
+        "file": "/assets/cars/premium/apex-muscle-lod0.glb",
+        "bytes": 3519684,
+        "triangles": 133516,
+        "dimensions": [
+          2.002446174621582,
+          1.5090597730636597,
+          4.936118125915527
+        ],
+        "wheels": [
+          {
+            "name": "wheel_fr",
+            "center": [
+              0.7955,
+              0.3469,
+              -1.397
+            ]
+          },
+          {
+            "name": "wheel_fl",
+            "center": [
+              -0.7955,
+              0.3469,
+              -1.397
+            ]
+          },
+          {
+            "name": "wheel_rr",
+            "center": [
+              0.7955,
+              0.3469,
+              1.397
+            ]
+          },
+          {
+            "name": "wheel_rl",
+            "center": [
+              -0.7955,
+              0.3469,
+              1.397
+            ]
+          }
+        ],
+        "materialGroups": [
+          "arch_liner_plastic",
+          "barrel_dark",
+          "black_gloss",
+          "black_plastic",
+          "bolt_dark",
+          "bolt_metal",
+          "bore_dark",
+          "brake_caliper",
+          "brake_disc",
+          "cab_aluminium",
+          "cab_anodised",
+          "cab_belt_cloth",
+          "cab_bottle_red",
+          "cab_cage_paint",
+          "cab_carbon",
+          "cab_dash_black",
+          "cab_foam",
+          "cab_hose",
+          "cab_lamp_amber",
+          "cab_lamp_red",
+          "cab_net_cloth",
+          "cab_plastic",
+          "cab_red_button",
+          "cab_screen_dial",
+          "cab_seam",
+          "cab_seat_cloth",
+          "cab_seat_pad",
+          "cab_seat_shell",
+          "cab_sheet_paint",
+          "cab_shell_paint",
+          "cab_switch_print",
+          "cab_wire_black",
+          "cab_wire_red",
+          "car_paint",
+          "car_vent_slat_plastic",
+          "dark_void",
+          "exhaust_metal",
+          "gloss_black",
+          "hub_dark",
+          "mirror",
+          "nut_paint",
+          "rain_light_red",
+          "spring_paint",
+          "steer_mark",
+          "steer_metal",
+          "steer_suede",
+          "steer_thread_grey",
+          "tyre_rubber",
+          "tyre_side_wall",
+          "underbody_dark",
+          "wheel_alloy_dark",
+          "window_glass",
+          "window_glass_side",
+          "wire_metal"
+        ]
+      },
+      {
+        "lod": 1,
+        "file": "/assets/cars/premium/apex-muscle-lod1.glb",
+        "bytes": 1616292,
+        "triangles": 50492,
+        "dimensions": [
+          2.002446174621582,
+          1.509011761522293,
+          4.933696269989014
+        ],
+        "wheels": [
+          {
+            "name": "wheel_fr",
+            "center": [
+              0.7955,
+              0.3469,
+              -1.397
+            ]
+          },
+          {
+            "name": "wheel_fl",
+            "center": [
+              -0.7955,
+              0.3469,
+              -1.397
+            ]
+          },
+          {
+            "name": "wheel_rr",
+            "center": [
+              0.7955,
+              0.3469,
+              1.397
+            ]
+          },
+          {
+            "name": "wheel_rl",
+            "center": [
+              -0.7955,
+              0.3469,
+              1.397
+            ]
+          }
+        ],
+        "materialGroups": [
+          "arch_liner_plastic",
+          "barrel_dark",
+          "black_gloss",
+          "black_plastic",
+          "bolt_dark",
+          "bolt_metal",
+          "bore_dark",
+          "brake_caliper",
+          "brake_disc",
+          "cab_aluminium",
+          "cab_anodised",
+          "cab_belt_cloth",
+          "cab_bottle_red",
+          "cab_cage_paint",
+          "cab_carbon",
+          "cab_dash_black",
+          "cab_foam",
+          "cab_hose",
+          "cab_lamp_amber",
+          "cab_lamp_red",
+          "cab_net_cloth",
+          "cab_plastic",
+          "cab_red_button",
+          "cab_screen_dial",
+          "cab_seam",
+          "cab_seat_cloth",
+          "cab_seat_pad",
+          "cab_seat_shell",
+          "cab_sheet_paint",
+          "cab_shell_paint",
+          "cab_switch_print",
+          "cab_wire_black",
+          "cab_wire_red",
+          "car_paint",
+          "car_vent_slat_plastic",
+          "dark_void",
+          "exhaust_metal",
+          "gloss_black",
+          "hub_dark",
+          "mirror",
+          "nut_paint",
+          "rain_light_red",
+          "spring_paint",
+          "steer_mark",
+          "steer_metal",
+          "steer_suede",
+          "steer_thread_grey",
+          "tyre_rubber",
+          "tyre_side_wall",
+          "underbody_dark",
+          "wheel_alloy_dark",
+          "window_glass",
+          "window_glass_side",
+          "wire_metal"
+        ]
+      },
+      {
+        "lod": 2,
+        "file": "/assets/cars/premium/apex-muscle-lod2.glb",
+        "bytes": 880296,
+        "triangles": 21461,
+        "dimensions": [
+          2.002158999443054,
+          1.508872614479065,
+          4.929946422576904
+        ],
+        "wheels": [
+          {
+            "name": "wheel_fr",
+            "center": [
+              0.7955,
+              0.3469,
+              -1.397
+            ]
+          },
+          {
+            "name": "wheel_fl",
+            "center": [
+              -0.7955,
+              0.3469,
+              -1.397
+            ]
+          },
+          {
+            "name": "wheel_rr",
+            "center": [
+              0.7955,
+              0.3469,
+              1.397
+            ]
+          },
+          {
+            "name": "wheel_rl",
+            "center": [
+              -0.7955,
+              0.3469,
+              1.397
+            ]
+          }
+        ],
+        "materialGroups": [
+          "arch_liner_plastic",
+          "barrel_dark",
+          "black_gloss",
+          "black_plastic",
+          "bolt_dark",
+          "bolt_metal",
+          "bore_dark",
+          "brake_caliper",
+          "brake_disc",
+          "cab_aluminium",
+          "cab_anodised",
+          "cab_belt_cloth",
+          "cab_bottle_red",
+          "cab_cage_paint",
+          "cab_carbon",
+          "cab_dash_black",
+          "cab_foam",
+          "cab_hose",
+          "cab_lamp_amber",
+          "cab_lamp_red",
+          "cab_net_cloth",
+          "cab_plastic",
+          "cab_red_button",
+          "cab_screen_dial",
+          "cab_seam",
+          "cab_seat_cloth",
+          "cab_seat_pad",
+          "cab_seat_shell",
+          "cab_sheet_paint",
+          "cab_shell_paint",
+          "cab_switch_print",
+          "cab_wire_black",
+          "cab_wire_red",
+          "car_paint",
+          "car_vent_slat_plastic",
+          "dark_void",
+          "exhaust_metal",
+          "gloss_black",
+          "hub_dark",
+          "mirror",
+          "nut_paint",
+          "rain_light_red",
+          "spring_paint",
+          "steer_mark",
+          "steer_metal",
+          "steer_suede",
+          "steer_thread_grey",
+          "tyre_rubber",
+          "tyre_side_wall",
+          "underbody_dark",
+          "wheel_alloy_dark",
+          "window_glass",
+          "window_glass_side",
+          "wire_metal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rally",
+    "name": "APEX RALLY",
+    "slug": "apex-rally",
+    "tevy": "family-sedan",
+    "rotationY": 0,
+    "license": "CC0-1.0",
+    "author": "tevy",
+    "url": "https://tevy.dev/models/family-sedan",
+    "sourceDimensions": [
+      2.0999999046325684,
+      1.4449945560214914,
+      4.9060282707214355
+    ],
+    "levels": [
+      {
+        "lod": 0,
+        "file": "/assets/cars/premium/apex-rally-lod0.glb",
+        "bytes": 3546260,
+        "triangles": 149996,
+        "dimensions": [
+          2.0999998791092827,
+          1.4449945560214914,
+          4.9060282707214355
+        ],
+        "wheels": [
+          {
+            "name": "wheel_FL",
+            "center": [
+              0.7950000166893005,
+              0.33399999141693115,
+              1.475000023841858
+            ]
+          },
+          {
+            "name": "wheel_FR",
+            "center": [
+              -0.7950000166893005,
+              0.33399999141693115,
+              1.475000023841858
+            ]
+          },
+          {
+            "name": "wheel_RL",
+            "center": [
+              0.7950000166893005,
+              0.33399999141693115,
+              -1.3550000190734863
+            ]
+          },
+          {
+            "name": "wheel_RR",
+            "center": [
+              -0.7950000166893005,
+              0.33399999141693115,
+              -1.3550000190734863
+            ]
+          }
+        ],
+        "materialGroups": [
+          "trim_matte",
+          "leather",
+          "reflector",
+          "belt",
+          "paint_body",
+          "trim_matte_body",
+          "trim_gloss_body",
+          "chrome.001_body",
+          "lamp_housing_body",
+          "lamp_red_inner_body",
+          "lamp_red_body",
+          "panel_gap_body",
+          "panel_gap",
+          "interior",
+          "trim_gloss",
+          "caliper",
+          "chrome.001",
+          "screen",
+          "glass",
+          "paint",
+          "mirror_glass",
+          "lamp_amber",
+          "exhaust",
+          "projector",
+          "light_front",
+          "lens",
+          "fabric",
+          "plate",
+          "tire",
+          "rim_paint",
+          "rim_machined",
+          "brake_disc",
+          "light_rear",
+          "lens_red",
+          "chassis",
+          "rubber",
+          "spring"
+        ]
+      },
+      {
+        "lod": 1,
+        "file": "/assets/cars/premium/apex-rally-lod1.glb",
+        "bytes": 1408964,
+        "triangles": 56732,
+        "dimensions": [
+          2.09999991653927,
+          1.445014946913755,
+          4.906012773513794
+        ],
+        "wheels": [
+          {
+            "name": "wheel_FL",
+            "center": [
+              0.7950000166893005,
+              0.33399999141693115,
+              1.475000023841858
+            ]
+          },
+          {
+            "name": "wheel_FR",
+            "center": [
+              -0.7950000166893005,
+              0.33399999141693115,
+              1.475000023841858
+            ]
+          },
+          {
+            "name": "wheel_RL",
+            "center": [
+              0.7950000166893005,
+              0.33399999141693115,
+              -1.3550000190734863
+            ]
+          },
+          {
+            "name": "wheel_RR",
+            "center": [
+              -0.7950000166893005,
+              0.33399999141693115,
+              -1.3550000190734863
+            ]
+          }
+        ],
+        "materialGroups": [
+          "trim_matte",
+          "leather",
+          "reflector",
+          "belt",
+          "paint_body",
+          "trim_matte_body",
+          "trim_gloss_body",
+          "chrome.001_body",
+          "lamp_housing_body",
+          "lamp_red_inner_body",
+          "lamp_red_body",
+          "panel_gap_body",
+          "panel_gap",
+          "interior",
+          "trim_gloss",
+          "caliper",
+          "chrome.001",
+          "screen",
+          "glass",
+          "paint",
+          "mirror_glass",
+          "lamp_amber",
+          "projector",
+          "light_front",
+          "lens",
+          "fabric",
+          "plate",
+          "tire",
+          "rim_paint",
+          "rim_machined",
+          "brake_disc",
+          "light_rear",
+          "lens_red"
+        ]
+      },
+      {
+        "lod": 2,
+        "file": "/assets/cars/premium/apex-rally-lod2.glb",
+        "bytes": 141784,
+        "triangles": 4792,
+        "dimensions": [
+          2.099999932151718,
+          1.4443185351867953,
+          4.911880970001221
+        ],
+        "wheels": [
+          {
+            "name": "wheel_FL",
+            "center": [
+              0.7950000166893005,
+              0.33399999141693115,
+              1.475000023841858
+            ]
+          },
+          {
+            "name": "wheel_FR",
+            "center": [
+              -0.7950000166893005,
+              0.33399999141693115,
+              1.475000023841858
+            ]
+          },
+          {
+            "name": "wheel_RL",
+            "center": [
+              0.7950000166893005,
+              0.33399999141693115,
+              -1.3550000190734863
+            ]
+          },
+          {
+            "name": "wheel_RR",
+            "center": [
+              -0.7950000166893005,
+              0.33399999141693115,
+              -1.3550000190734863
+            ]
+          }
+        ],
+        "materialGroups": [
+          "trim_matte",
+          "paint",
+          "trim_gloss",
+          "chrome.001",
+          "lamp_housing",
+          "lamp_red",
+          "light_rear",
+          "backlight",
+          "panel_gap",
+          "interior",
+          "glass",
+          "mirror_glass",
+          "leather",
+          "tire",
+          "rim_paint",
+          "rim_machined"
+        ]
+      }
+    ]
+  }
+]

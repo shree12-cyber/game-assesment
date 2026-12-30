@@ -41,11 +41,16 @@ test("each selectable car has a distinct, explicitly synthesized engine identity
   assert.ok(Object.values(ENGINE_PROFILES).every(profile=>profile.idleHz>0&&profile.redlineHz>profile.idleHz&&profile.harmonic>1));
 });
 
-test("the three original spline tracks are the only built-in race maps", () => {
+test("the three original spline tracks are the only built-in race maps", async () => {
   const maps = builtinMaps();
   assert.deepEqual(maps.map((map) => map.id), ["horizon-city", "coastal-escape", "mountain-rush"]);
   assert.ok(maps.every((map) => map.status === "ready" && map.kind === "builtin" && map.layout?.checkpoints.length === 40));
-  assert.ok(maps.every((map) => map.assetUrl === null && map.previewUrl?.endsWith(`${map.id}.svg`)));
+  assert.ok(maps.every((map) => map.assetUrl === null && map.previewUrl?.endsWith(`${map.id}-race.jpg`)));
+  for(const map of maps){
+    const image=await readFile(new URL(`../public${map.previewUrl}`,import.meta.url));
+    assert.equal(image.readUInt16BE(0),0xffd8,"track card uses a real captured JPEG");
+    assert.ok(image.length>10000,"track preview is not an empty placeholder");
+  }
 });
 test("server map catalog exposes generated definitions and no imported GLBs", async()=>{
  const catalog=await getMapCatalog();

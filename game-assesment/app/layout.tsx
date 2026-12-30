@@ -2,9 +2,11 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "./racing.css";
 import "./gameplay.css";
+import "./presentation.css";
+import "./motorfest.css";
 
 export const metadata: Metadata = {
-  title: "APEX Motorfest — Own the Next Corner",
+  title: "APEX Motorfest | Your Next Great Drive",
   description: "An original browser racing project with a cinematic garage, licensed circuit library, suspension physics, drifting and nitro.",
 };
 

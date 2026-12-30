@@ -2,15 +2,24 @@ import type { TrackRuntime } from "./tracks.ts";
 import type { Vec3 } from "../maps/types";
 
 export type SceneryKind = "building" | "tree" | "palm" | "rock" | "billboard";
+export const TERRAIN_OFFSETS=[-190,-100,-48,-24,0,24,48,100,190];
 export interface SceneryPlacement { kind: SceneryKind; sampleIndex: number; lateral: number; groundY: number; slope: number; footprintRadius: number; height: number; roadClearance:number; position: Vec3; yaw: number; valid: boolean; reason?: string }
 
 /** Height of the analytic terrain surface used to build the scenic terrain mesh. */
 export function sampleTerrainHeight(runtime: TrackRuntime, sampleIndex: number, lateral: number) {
   const sample = runtime.samples[((sampleIndex % runtime.samples.length) + runtime.samples.length) % runtime.samples.length];
   if (runtime.definition.theme === "city") return 0;
-  const distance = Math.max(0, Math.abs(lateral) - runtime.definition.width * .5), falloff = runtime.definition.theme === "mountain" ? .085 : .19;
-  const drop = .08 + distance * falloff + Math.sin(sampleIndex * .013 + lateral * .035) * Math.min(2, distance * .02);
-  return sample.position[1] + Math.sin(sample.bank) * lateral - drop;
+  const height=(offset:number)=>{
+    const distance=Math.max(0,Math.abs(offset)-runtime.definition.width*.5),falloff=runtime.definition.theme==="mountain"?.085:.19;
+    const drop=.08+distance*falloff+Math.sin(sampleIndex*.013+offset*.035)*Math.min(2,distance*.02);
+    return sample.position[1]+Math.sin(sample.bank)*offset-drop;
+  };
+  // Plants sit on a sampled cross-section of the actual triangle mesh. Sampling
+  // the analytic curve between those vertices could leave roots above the mesh.
+  const upper=TERRAIN_OFFSETS.findIndex(offset=>offset>=lateral);
+  if(upper<=0)return height(lateral);
+  const a=TERRAIN_OFFSETS[upper-1],b=TERRAIN_OFFSETS[upper],t=(lateral-a)/(b-a);
+  return height(a)*(1-t)+height(b)*t;
 }
 
 /** Deterministic track-relative placement with explicit ground contact and road clearance. */

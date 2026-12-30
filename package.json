@@ -1,7 +1,9 @@
 {
   "name": "office-grand-prix",
   "private": true,
-  "engines": { "node": ">=24.12.0 <25" },
+  "engines": {
+    "node": ">=24.12.0 <25"
+  },
   "dependencies": {
     "@react-three/postprocessing": "^3.2.3",
     "motion": "^15.0.3",
@@ -26,6 +28,7 @@
     "check:secrets": "node scripts/check-secrets.mjs",
     "test:solo:browser": "node game-assesment/scripts/primary-race-smoke.mjs",
     "test:network": "node --test server/network.test.mjs",
-    "test:network:browser": "node scripts/multiplayer-browser-smoke.mjs"
+    "test:network:browser": "node scripts/multiplayer-browser-smoke.mjs",
+    "test:visual:browser": "node game-assesment/scripts/visual-mobile-smoke.mjs"
   }
 }

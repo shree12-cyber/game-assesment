@@ -5,6 +5,7 @@ import { useGame } from "@/lib/game/store";
 
 /** Light-weight boost cues attached to the car; camera pose is never touched. */
 export function NitroEffects({ externalBoost }: { externalBoost?: () => boolean }) {
+  const quality=useGame(s=>s.quality),count=quality==="low"?6:quality==="medium"?12:18;
   const flames = useRef<Group>(null), streaks = useRef<InstancedMesh>(null), glow=useRef<PointLight>(null), strength = useRef(0);
   const dummy = useMemo(() => new Object3D(), []);
   useFrame(({ clock }, dt) => {
@@ -28,7 +29,7 @@ export function NitroEffects({ externalBoost }: { externalBoost?: () => boolean 
     if (Array.isArray(mat)) mat.forEach((m) => { if ("opacity" in m) m.opacity = power * .7; });
     else if ("opacity" in mat) mat.opacity = power * .7;
     const time = clock.elapsedTime * (13 + power * 32);
-    for (let i = 0; i < 18; i++) {
+    for (let i = 0; i < count; i++) {
       const side = i % 2 ? 1 : -1, row = Math.floor(i / 2), z = -1.8 - ((row * 2.8 + time) % 25);
       dummy.position.set(side * (1.45 + (row % 3) * .48), .18 + (row % 4) * .42, z);
       dummy.rotation.set(0, 0, side * (row % 2 ? .13 : -.13));
@@ -45,7 +46,7 @@ export function NitroEffects({ externalBoost }: { externalBoost?: () => boolean 
         <mesh scale={[.56,1.16,.56]}><coneGeometry args={[.12,.82,7,1]}/><meshBasicMaterial color="#c7ffff" transparent opacity={0} depthWrite={false} toneMapped={false}/></mesh>
       </group>)}
     </group>
-    <instancedMesh ref={streaks} args={[undefined,undefined,18]} frustumCulled={false} visible={false}>
+    <instancedMesh ref={streaks} args={[undefined,undefined,count]} frustumCulled={false} visible={false}>
       <boxGeometry args={[.018,.018,1]}/><meshBasicMaterial color="#b5f6ff" transparent opacity={0} depthWrite={false} toneMapped={false}/>
     </instancedMesh>
   </>;
